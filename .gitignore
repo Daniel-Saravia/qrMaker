@@ -1,0 +1,25 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Output files (QR images)
+*.png
+*.svg
+
+# Environment files (if added later)
+.env
+.env.local
+.env.*.local
+
+# VS Code settings
+.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Lock files (optional, if you don’t want to commit them)
+# package-lock.json
+# yarn.lock
